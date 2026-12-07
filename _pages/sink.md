@@ -1,0 +1,234 @@
+---
+title: Components
+subtitle: Every Markdown element and editorial component, ready to copy
+header_type: base
+permalink: /sink/
+show_sidetoc: true
+mathjax: true
+mermaid: true
+include_on_search: false
+gallery_alts:
+  https://picsum.photos/id/1043/1200/800: Pine trees and a granite cliff above a calm river
+  https://picsum.photos/id/1050/1200/800: Pale sea cliffs and rock stacks rising from turquoise water
+  https://picsum.photos/id/1057/1200/800: Green wooded mountains dropping to the sea at sunset
+series:
+  - id: starter-tour
+    order: 2
+---
+
+This page renders each element that Markdown and the theme's includes
+produce, in the current skin. Switch the color mode in the navbar to check
+both. Open this page's source, `_pages/sink.md`, to copy an example into your
+own pages. The [rich content guide](https://dieghernan.github.io/chulapa2/docs/rich-content)
+explains each one.
+
+## Headings and text
+
+Paragraphs keep a comfortable measure. Text can be **bold**, *italic*,
+~~struck through~~, `inline code`, <kbd>Ctrl</kbd> + <kbd>K</kbd>,
+<mark>highlighted</mark> or a [link to the next section](#images).
+
+### A third-level heading
+
+#### A fourth-level heading
+
+Every heading gets a permalink on hover or focus.
+
+## Images
+
+![A narrow alley between red brick buildings, with plants and fire escapes on the walls](https://picsum.photos/id/1047/1200/800)
+
+A Markdown image followed by a line with `{: .caption}` becomes a figure
+with a caption.
+{: .caption}
+
+<figure class="figure">
+  <img class="figure-img img-fluid rounded" src="https://picsum.photos/id/1047/1200/800" width="1200" height="800" alt="A narrow alley between red brick buildings, with plants and fire escapes on the walls">
+  <figcaption class="figure-caption">Bootstrap's figure, written in HTML.</figcaption>
+</figure>
+
+## Blockquotes
+
+> Preview the article at the width your readers are likely to use.
+>
+> > A nested quote keeps its indent without a second border.
+
+<figure>
+  <blockquote class="blockquote">
+    <p>Check the preview with a keyboard before signing off.</p>
+  </blockquote>
+  <figcaption class="blockquote-footer">Alex Rivera, <cite>Sample editorial checklist</cite></figcaption>
+</figure>
+
+## Callouts
+
+Review the [opening hours](#lists) before you go.
+{: .callout-note role="note" aria-label="Note"}
+
+Arrive early to [find a table](#tables).
+{: .callout-tip role="note" aria-label="Tip"}
+
+Some stalls [close on Mondays](#tables).
+{: .callout-important role="note" aria-label="Important"}
+
+Card payments may need a [minimum amount](#tables).
+{: .callout-warning role="note" aria-label="Warning"}
+
+Do not leave [bags](#lists) unattended.
+{: .callout-caution role="note" aria-label="Caution"}
+
+## Lists
+
+1. Write the draft.
+2. Preview the generated page.
+3. Publish after review.
+
+- Check the article metadata.
+- Review the media:
+  - Check image descriptions.
+  - Try the video controls.
+
+- [x] Check the opening hours.
+- [ ] Bring a reusable bag.
+
+Draft
+: An article still being edited.
+
+Preview
+: A build you can inspect before publication.
+
+## Tables
+
+| Stall | Opens | Closes |
+| --- | --- | --- |
+| Fruit | 08:00 | 14:00 |
+| Bakery | 07:30 | 13:30 |
+
+| Check | Status | Time |
+| :--- | :---: | ---: |
+| Links | Done | 2 min |
+| Mobile view | Done | 5 min |
+| Keyboard | Pending | 4 min |
+
+Wide tables scroll sideways on narrow screens:
+
+| Stall | Speciality | Note |
+| --- | --- | --- |
+| `north-corner` | `seasonal-fruit-and-vegetables-from-the-valley` | Opens before the bakery and closes after the last delivery |
+| `south-arcade` | `cured-meats-cheese-and-preserves-in-jars` | Shares its tables with the café on rainy mornings |
+
+## Code
+
+```yaml
+layout: default
+show_toc: true
+mermaid: true
+```
+
+```ruby
+puts "The market opens at 08:00"
+```
+
+## Horizontal rule
+
+The paragraph above the rule.
+
+---
+
+The paragraph below the rule.
+
+## Disclosures
+
+<details>
+  <summary>Additional information</summary>
+  <p>The native <code>&lt;details&gt;</code> element opens without JavaScript.</p>
+</details>
+
+## Card
+
+<div class="card mb-5">
+  <img class="card-img-top" src="https://picsum.photos/id/1065/800/200" alt="">
+  <div class="card-body">
+    <h3>A card heading</h3>
+    <p class="mb-0">Cards keep their own spacing.</p>
+  </div>
+</div>
+
+## Footnotes
+
+Preview the draft locally,[^preview] check its public URL after deployment,[^canonical]
+and sign off after a keyboard pass.[^keyboard]
+
+[^preview]: A local preview shows your current files before they reach the public site.
+[^canonical]: The canonical URL is the preferred public address for a page.
+[^keyboard]: Test Tab and Enter on links and controls, and check that focus is visible.
+
+## Mathematics
+
+For a right triangle, the Pythagorean theorem states that $$a^2 + b^2 = c^2$$.
+
+$$
+\int_0^1 x\,dx = \frac{1}{2}.
+$$
+
+## Diagrams
+
+```mermaid
+flowchart LR
+  accTitle: Planning a market visit
+  accDescr: Check the opening hours, then browse the stalls and find a table.
+  A[Check the hours] -->|Market is open| B[Browse the stalls]
+  B --> C[Find a table]
+```
+
+## Series navigation
+
+{% include snippets/series-chapters.html %}
+
+## Media
+
+{% include snippets/video.html provider="youtube" id="1hXYuWTWVww"
+   name="Menorca - Isla Bonita"
+   description="Aerial footage of Menorca, filmed in 2019 with a Mavic Pro drone."
+   thumbnail_url="https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg"
+   upload_date="2019-07-27T12:44:00-07:00"
+   duration="PT2M52S" %}
+
+{% include snippets/spotify.html id="51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" %}
+
+## Galleries
+
+{% include snippets/masonry.html external="https://picsum.photos/id/1043/1200/800, https://picsum.photos/id/1050/1200/800, https://picsum.photos/id/1057/1200/800" image_alts=page.gallery_alts photoswipe=true %}
+
+{% include snippets/carousel.html external="https://picsum.photos/id/1043/1200/800, https://picsum.photos/id/1050/1200/800, https://picsum.photos/id/1057/1200/800" image_alts=page.gallery_alts label="Landscapes" interval=4000 controls=true indicators=true photoswipe=true %}
+
+## Map
+
+A [Leaflet](https://leafletjs.com/) map. Its tiles and markers keep Leaflet's
+square corners.
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+<div id="sink-leaflet-map" class="leaflet-container my-3" style="height: 22rem" role="region" aria-label="Leaflet map" hidden></div>
+<p><span id="sink-leaflet-status" role="status"></span><a href="https://www.openstreetmap.org/#map=13/40.4153/-3.7074">Open the map on OpenStreetMap</a></p>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const container = document.getElementById("sink-leaflet-map");
+    // Leaflet needs its stylesheet to position and clip the map tiles.
+    if (!window.L || getComputedStyle(container).overflowX !== "hidden") return;
+    container.hidden = false;
+    const map = L.map(container, { scrollWheelZoom: false }).setView([40.4153, -3.7074], 13);
+    const tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    });
+    let loadedTile = false;
+    tiles.once("tileload", () => { loadedTile = true; });
+    tiles.once("load", () => {
+      if (!loadedTile) document.getElementById("sink-leaflet-status").textContent = "Map imagery could not be loaded. ";
+    });
+    tiles.addTo(map);
+    L.marker([40.4153, -3.7074]).addTo(map).bindPopup("Plaza Mayor").openPopup();
+  });
+</script>
