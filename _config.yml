@@ -13,8 +13,8 @@
 # 1. Getting started
 # =============================================================================
 
-title               :     My journal # Your site's name: browser tab and navbar.
-description         :     Stories, places and everyday discoveries # A sentence about your site, for search engines and feeds.
+title               :     My journal # Your site's name: browser tab, navbar and home page header.
+description         :     Stories, places and everyday discoveries # A sentence about your site, for search engines, feeds and the home page header.
 subtitle            :     A personal journal # A short tagline for the feeds.
 lang                :     en-US # The language you write in, e.g. es-ES
 
