@@ -203,6 +203,8 @@ flowchart LR
 
 ## Galleries
 
+Select an image to open it full screen in PhotoSwipe.
+
 {% include snippets/masonry.html external="https://picsum.photos/id/1043/1200/800, https://picsum.photos/id/1050/1200/800, https://picsum.photos/id/1057/1200/800" image_alts=page.gallery_alts photoswipe=true %}
 
 {% include snippets/carousel.html external="https://picsum.photos/id/1043/1200/800, https://picsum.photos/id/1050/1200/800, https://picsum.photos/id/1057/1200/800" image_alts=page.gallery_alts label="Landscapes" interval=4000 controls=true indicators=true photoswipe=true %}
