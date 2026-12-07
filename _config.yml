@@ -126,23 +126,23 @@ google_fonts: []
 
 # C.2. Main appearance
 chulapa-skin:
-  skin              :     butterfly # A bundled skin, or auto for a palette from vars.primary-base.
+  skin              :     media # A bundled skin, or auto for a palette from vars.primary-base.
   autothemer        :     # true generates a palette from vars.primary-base.
   highlight         :     # default[theme] Syntax highlighting palette.
-  use-dual-mode     :     # true generates the alternate appearance. A chulapa-skin-dark section takes precedence.
+  use-dual-mode     :     true # Adds a dark appearance generated from the skin. A chulapa-skin-dark section takes precedence.
   vars:
     primary-base    :     # e.g. "#285d70"
     # body-font-family: "Rubik, sans-serif"
     # heading-font-family: "Raleway, sans-serif"
 
-# C.3. Alternate appearance, usually dark. Adds the color mode selector.
-# Comment out the whole section for a site with one appearance.
-chulapa-skin-dark:
-  skin              :     butterfly-dim
-  autothemer        :
-  highlight         :
-  vars:
-    primary-base    :
+# C.3. Alternate appearance, usually dark, instead of the generated one.
+# It also adds the color mode selector.
+# chulapa-skin-dark:
+#   skin: slate
+#   autothemer:
+#   highlight:
+#   vars:
+#     primary-base:
 
 # D. Content
 # D.1. Pagination of the posts on the home page, index.html.

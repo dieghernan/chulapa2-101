@@ -4,7 +4,7 @@ A ready-to-use personal blog built with [<span class="chulapa">chulapa2</span>](
 a Jekyll theme on Bootstrap 6. It includes three sample posts, a paginated
 home page, an About page, archives by year, category and tag, MiniSearch
 search, subscription feeds and a page with every component, ready to copy.
-It uses the Butterfly skin, with Butterfly Dim as its dark mode.
+It uses the Media skin, with a dark mode generated from it.
 
 [See the live site](https://dieghernan.github.io/chulapa2-101/).
 
@@ -81,9 +81,11 @@ under `navbar.nav` in `_config.yml`.
 
 ## Change the look
 
-Change `skin: butterfly` under `chulapa-skin`, and `skin: butterfly-dim`
-under `chulapa-skin-dark`, to any skin in the
-[skin catalog](https://dieghernan.github.io/chulapa2/skins). To generate a
+Change `skin: media` under `chulapa-skin` to any skin in the
+[skin catalog](https://dieghernan.github.io/chulapa2/skins).
+`use-dual-mode: true` adds a dark mode: the skin's own dark version when it
+has one, or one generated from it. To choose the dark skin yourself,
+uncomment `chulapa-skin-dark` and set its `skin`. To generate a
 palette from your own color instead, set `skin: auto` and `primary-base`
 under `vars`. The [theming guide](https://dieghernan.github.io/chulapa2/docs/theming)
 lists every option.
