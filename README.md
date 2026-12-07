@@ -1,48 +1,63 @@
 # <span class="chulapa">chulapa2</span> 101
 
 A ready-to-use personal blog built with [<span class="chulapa">chulapa2</span>](https://github.com/dieghernan/chulapa2),
-a Jekyll theme on Bootstrap 6. It includes three sample posts, a paginated
-home page, an About page, archives by year, category and tag, MiniSearch
-search, subscription feeds and a page with every component, ready to copy.
-It uses the Media skin, with a dark mode generated from it.
+a Jekyll theme on Bootstrap 6. It comes with three sample posts, an About
+page, archives, search, feeds and a page of component examples, ready for
+you to make your own.
 
 [See the live site](https://dieghernan.github.io/chulapa2-101/).
 
-## Create and publish your site
+You do everything on github.com, in about 10 minutes. You need a free
+[GitHub account](https://github.com/signup) and no software on your
+computer.
 
-You can do everything on GitHub. You need no software on your computer.
+## 1. Create your repository
 
-1. Select [Use this template](https://github.com/dieghernan/chulapa2-101/generate)
-   and create your repository. Make it public.
-2. In your new repository, open **Settings > Pages** and set **Source** to
-   **GitHub Actions**.
-3. Open `_config.yml`, select the pencil icon and change `title`,
-   `description` and `author.name`. Commit the changes to `main`.
+Select [Use this template > Create a new repository](https://github.com/dieghernan/chulapa2-101/generate).
+Give it a name, such as `my-site`, set it to **Public**, and select
+**Create repository**.
 
-The workflow also ran when you created the repository and failed, because
-Pages was still off. Your commit in step 3 starts it again.
+**Result:** a repository with the same files as this one. Your site will be
+public, so leave out anything you would not share.
 
-The **Actions** tab shows the build. When it finishes, **Settings > Pages**
-shows your site's address, such as `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`.
-Every commit to `main` publishes the site again.
+## 2. Turn on GitHub Pages
 
-The workflow sets the site's address and path for you, and fills in your
-avatar from your GitHub profile. To use a custom domain, set `url` in
-`_config.yml`.
+In your repository, open **Settings > Pages**. Under **Build and
+deployment**, set **Source** to **GitHub Actions**.
 
-## Add your content
+**Result:** the Source menu shows GitHub Actions. The site publishes after
+your next commit, in step 3.
 
-| What to change | File or folder |
-| --- | --- |
-| Site title, description, your name and the menu | `_config.yml` |
-| Home page introduction | `index.html` |
-| About page | `_pages/about.md` |
-| Blog posts | `_posts/` |
-| Archive, category and tag pages | `_pages/archive.md`, `_pages/categories.md` and `_pages/tags.md` |
-| Component examples | `_pages/sink.md` |
+## 3. Make it yours
 
-To add a post, create a file in `_posts/` whose name starts with its date,
-such as `_posts/2026-06-01-hello.md`, and start it with:
+Open `_config.yml` and select the pencil icon to edit it. Under
+**1. Getting started**, change these lines and keep the spaces before each
+value:
+
+```yaml
+title               :     Ana in Madrid
+description         :     Notes and stories from Madrid
+```
+
+```yaml
+author:
+  name              :     Ana García
+```
+
+Select **Commit changes** and confirm. Then open the **Actions** tab: the
+**Deploy site to Pages** workflow builds your site in one or two minutes.
+
+**Result:** **Settings > Pages** shows your site's address, such as
+`https://ana.github.io/my-site/`. Your title is in the navbar and your name
+in the footer. Every commit to `main` publishes the site again.
+
+The large heading of the home page comes from `title` and `subtitle` at the
+top of `index.html`. Edit them the same way.
+
+## 4. Write your first post
+
+In the `_posts` folder, select **Add file > Create new file**. Name it with
+today's date and a short title, such as `2026-12-07-hello.md`, and paste:
 
 ```markdown
 ---
@@ -51,89 +66,92 @@ categories: [Journal]
 tags: [journal]
 ---
 
-This is my second post.
+This is my first post. Text can be **bold**, *italic* or a
+[link](https://github.com/).
 ```
 
-A post with a future date stays unpublished until a build runs on or after
-that date. Edit or delete the sample posts and replace the sample text and
-the `hello@example.com` address on About before you publish your own content.
+Commit the file.
 
-The sample images come from [Lorem Picsum](https://picsum.photos/). To use your
-own, upload them to a folder such as `assets/img/` and link them with
-`relative_url`:
+**Result:** after the next build, the post is the first card on the home
+page. A post dated in the future stays hidden until a build runs on or after
+that date.
+
+To add an image, upload it to a folder such as `assets/img/` with
+**Add file > Upload files**, and add this line to the post, with a
+description of the image:
 
 ```markdown
-![A description of the image]({{ '/assets/img/my-photo.jpg' | relative_url }})
+![The Retiro pond at sunset]({{ '/assets/img/retiro.jpg' | relative_url }})
 ```
 
-Write alternative text that describes each image.
+## 5. Change the look
 
-## Explore the components
+In `_config.yml`, change `skin: media` under `chulapa-skin` to another
+skin from the [skin catalog](https://dieghernan.github.io/chulapa2/skins),
+such as `flatly` or `journal`.
 
-**Components**, in the menu, shows callouts, tables, code, footnotes,
-equations, diagrams, galleries, a carousel, video and a map. Open
-[its source](_pages/sink.md) to copy an example into your own pages.
+**Result:** the new colors and fonts, with a dark mode from the selector in
+the navbar. To generate the colors from your own instead, set `skin: auto`
+and a color in `primary-base`. The
+[theming guide](https://dieghernan.github.io/chulapa2/docs/theming) explains
+every option.
 
-About and Components form the **Starter tour**, a reading series. Its name
-is under `series` in `_config.yml`, and each page joins it in its front
-matter. To remove the components page, delete `_pages/sink.md` and its entry
-under `navbar.nav` in `_config.yml`.
+## 6. Replace the sample content
 
-## Change the look
-
-Change `skin: media` under `chulapa-skin` to any skin in the
-[skin catalog](https://dieghernan.github.io/chulapa2/skins).
-`use-dual-mode: true` adds a dark mode: the skin's own dark version when it
-has one, or one generated from it. To choose the dark skin yourself,
-uncomment `chulapa-skin-dark` and set its `skin`. To generate a
-palette from your own color instead, set `skin: auto` and `primary-base`
-under `vars`. The [theming guide](https://dieghernan.github.io/chulapa2/docs/theming)
-lists every option.
-
-`_config.yml` lists every setting of <span class="chulapa">chulapa2</span>.
-Blank settings use the theme defaults, and commented lines show optional
-features, such as comments, analytics, Google Fonts and Font Awesome. The
-[configuration reference](https://dieghernan.github.io/chulapa2/docs/configuration)
-describes each one.
-
-## Customization files
-
-These files contain only comments, so they change nothing until you add
-your own code:
-
-| File | Adds |
+| File | What to do |
 | --- | --- |
-| `_includes/custom/custom_head_before_css.html` | HTML in `<head>`, before the theme stylesheets. |
-| `_includes/custom/custom_head.html` | HTML at the end of `<head>`, such as favicons. |
-| `_includes/custom/custom_bottomscripts.html` | Scripts at the end of each page. |
-| `_includes/custom/custom_article_footer.html` | HTML after the content of each post and page. |
-| `_includes/custom/giscus.html` | Your [Giscus](https://giscus.app/) comments script. |
-| `assets/css/custom.scss` | Your CSS or Sass, loaded after the theme stylesheet. |
+| `_posts/` | Delete the three sample posts when you have your own. |
+| `_pages/about.md` | Write about yourself and change the `hello@example.com` address. |
+| `index.html` | Change the heading and the introduction. |
+| `_pages/sink.md` | Keep it as a source of examples, or delete it and its **Components** entry under `navbar.nav` in `_config.yml`. |
 
-Keep the two `---` lines at the top of `custom.scss`. The
-[custom CSS and HTML guide](https://dieghernan.github.io/chulapa2/docs/custom-css-and-html)
-has examples.
+Keep the other files in `_pages/`: they make the archive, category, tag,
+search and 404 pages.
 
-## Preview on your computer
+### Before you share your site
 
-This is optional. Install [Ruby](https://www.ruby-lang.org/) and Bundler,
-then run from the repository folder:
+- [ ] `title`, `description` and `author.name` in `_config.yml` are yours.
+- [ ] The heading and introduction in `index.html` are yours.
+- [ ] The About page has your text and contact address.
+- [ ] The sample posts are gone or replaced.
+- [ ] The menu in `_config.yml` lists only pages you keep.
 
-```sh
-bundle install
-bundle exec jekyll serve
-```
+## 7. Go further
 
-Open <http://localhost:4000>. Restart Jekyll after changing `_config.yml`.
+- **Components:** the Components page shows callouts, tables, code,
+  footnotes, equations, diagrams, galleries, video and a map. Copy them
+  from [its source](_pages/sink.md).
+- **More settings:** parts 2 and 3 of `_config.yml` hold the menu, footer,
+  search, comments, analytics, fonts and every other option. The
+  [configuration reference](https://dieghernan.github.io/chulapa2/docs/configuration)
+  describes each one.
+- **Your own HTML and CSS:** the files in `_includes/custom/` and
+  `assets/css/custom.scss` contain only comments until you add your code.
+  See [Add your own CSS and HTML](https://dieghernan.github.io/chulapa2/docs/custom-css-and-html).
+- **Custom domain:** set `url` in `_config.yml`, such as
+  `https://example.com`. On GitHub Pages without one, leave `url` and
+  `baseurl` blank: the workflow sets them.
+- **Preview on your computer:** install [Ruby](https://www.ruby-lang.org/),
+  then run `bundle install` and `bundle exec jekyll serve` in the repository
+  folder and open <http://localhost:4000>.
+- **Stay on one theme version:** `remote_theme: dieghernan/chulapa2` loads
+  the latest version at every build. Append `@` and a release tag or commit,
+  such as `dieghernan/chulapa2@904b074`, to pin it.
+- **Coming from <span class="chulapa">chulapa</span>?** Read the
+  [migration guide](https://dieghernan.github.io/chulapa2/docs/migrating-from-chulapa).
 
-## Update the theme
+## If the build fails
 
-`remote_theme: dieghernan/chulapa2` loads the latest version of the theme at
-every build. To stay on one version, append `@` and a release tag or commit,
-such as `dieghernan/chulapa2@904b074`, and change it when you want to update.
+Open **Actions**, select the failed run and read the failed step:
 
-Coming from a <span class="chulapa">chulapa</span> site? Read the
-[migration guide](https://dieghernan.github.io/chulapa2/docs/migrating-from-chulapa).
+- **Setup Pages** fails when Pages does not use GitHub Actions. Repeat
+  [step 2](#2-turn-on-github-pages), then select **Re-run all jobs**.
+- **Run `bundle exec jekyll build`** reports a YAML error when the
+  indentation in `_config.yml` or in a post's front matter is off. Compare
+  it with the examples above, commit the fix and wait for the new run.
+
+To publish without a new commit, open **Actions > Deploy site to Pages** and
+select **Run workflow**.
 
 ## License
 

@@ -1,90 +1,54 @@
 # chulapa2 101 configuration
 #
-# Start with section A: your site's title, description and your name.
-# Blank settings use the theme defaults, and commented lines show optional
-# settings you can turn on. Every option is described in the configuration
-# reference: https://dieghernan.github.io/chulapa2/docs/configuration
-# Restart `jekyll serve` after changing this file.
+# This file has three parts:
+#   1. Getting started: your site's name, your name and its look.
+#   2. Personalization: the menu, the footer, search and more about you.
+#   3. Advanced settings: integrations and technical options.
+# Most sites only need part 1. Blank settings use the theme defaults, and
+# commented lines (starting with #) show optional settings you can turn on.
+# Every option is described in the configuration reference:
+# https://dieghernan.github.io/chulapa2/docs/configuration
 
-# Theme. Append @TAG or @COMMIT to stay on one version of chulapa2.
-remote_theme: dieghernan/chulapa2
+# =============================================================================
+# 1. Getting started
+# =============================================================================
 
-# A. Site settings
-# A.1. Identity
-title               :     My journal # Plain text: browser tab, metadata and the navbar brand.
-description         :     Stories, places and everyday discoveries # Home page and feed description.
-subtitle            :     A personal journal # Short tagline for the feeds.
-url                 :     # Leave blank on GitHub Pages. Set it for a custom domain, e.g. https://example.com
-baseurl             :     # Leave blank: the publishing workflow sets it.
-lang                :     en-US # Language tag, e.g. es-ES
-words_per_minute    :     # default[200] Reading time in the tag and category clouds.
-timezone            :     # e.g. Europe/Madrid
+title               :     My journal # Your site's name: browser tab and navbar.
+description         :     Stories, places and everyday discoveries # A sentence about your site, for search engines and feeds.
+subtitle            :     A personal journal # A short tagline for the feeds.
+lang                :     en-US # The language you write in, e.g. es-ES
 
-# A.2. Author, sharing and structured data
-# Without a name or avatar, the theme uses your GitHub profile.
 author:
-  name              :     Your name
-  url               :     /about/ # Profile URL or a site path.
+  name              :     Your name # Shown on posts and in the footer.
+  url               :     /about/ # Your About page, or a profile URL.
   avatar            :     # A square image. Default: your GitHub avatar.
   location          :     # e.g. Madrid, Spain
   x_handle          :     # X account for twitter:creator, with or without @.
   # links:
   #   - url: https://github.com/username   # Or an email address.
-  #     icon: bi bi-github                 # Bootstrap Icons, or Font Awesome (see A.3).
+  #     icon: bi bi-github                 # An icon from https://icons.getbootstrap.com/
   #     label: GitHub
-x_handle            :     # X account for the X Card.
-social_image        :     # Default sharing image. Default: your GitHub avatar.
-# social_image_alt: A street in Madrid
-# social_image_width: 1200
-# social_image_height: 630
-# social_image_type: image/jpeg
-social_locale       :     # language_TERRITORY, e.g. en_US
-social_locale_alternates: [] # e.g. [es_ES, fr_FR]
-# Optional JSON-LD publisher. Without it, the publisher is the site author
-# or the GitHub owner, with the home page as its URL.
-# publisher:
-#   type: Organization    # Or Person.
-#   name:
-#   url:
-#   logo:                 # Organization only.
-#   image:                # Person only.
 
-# A.3. Icons
-# Bootstrap Icons work without configuration: https://icons.getbootstrap.com/
-# Font Awesome Free is opt-in.
-fa_version          :     # 6 or 7 to load Font Awesome Free.
-fa_kit_code         :     # A hosted Font Awesome Kit. Takes precedence over fa_version.
+# The look of your site. Browse the skins: https://dieghernan.github.io/chulapa2/skins
+# Skins, the Auto Themer and the tokens in vars: https://dieghernan.github.io/chulapa2/docs/theming
+chulapa-skin:
+  skin              :     media # A bundled skin, or auto for a palette from vars.primary-base.
+  autothemer        :     # true generates a palette from vars.primary-base.
+  highlight         :     # default[theme] Syntax highlighting palette.
+  use-dual-mode     :     true # Adds a dark mode: the skin's own, or one generated from it.
+  vars:
+    primary-base    :     # e.g. "#285d70"
+    # body-font-family: "Rubik, sans-serif"
+    # heading-font-family: "Raleway, sans-serif"
 
-# A.4. Analytics
-gtag_id             :     # Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX
-goatcounter         :     # Counting endpoint, e.g. https://example.goatcounter.com/count
+# You can stop here. Commit the file, and the site publishes in a minute or two.
 
-# A.5. Search
-# The search page is _pages/search.md.
-search:
-  provider          :     minisearch # minisearch, fusejs or algolia. Blank turns search off.
-  label             :     # default[Search]
-  landing_page      :     /search/ # default[/search]
-  maxwords          :     # default[30] Words of each page in the local index.
-  show_attrib       :     # default[true]
-  algolia_logo      :     # default[true] Check your plan before hiding it.
-# Algolia reads an index that you build and publish yourself.
-# algolia:
-#   application_id:
-#   index_name:
-#   search_only_api_key:
+# =============================================================================
+# 2. Personalization
+# =============================================================================
 
-# A.6. Comments
-# Posts show comments once a provider is set (see show_comments in D.3).
-# For giscus, put the script from https://giscus.app/ in
-# _includes/custom/giscus.html.
-comments:
-  provider          :     # giscus or disqus.
-  disqus_shortname  :
-  # giscus_include: custom/giscus.html
-
-# B. Navigation
-# B.1. Navbar
+# The menu. Each entry has a title and a url, or a child list for a submenu.
+# Write each url without the repository name: the theme adds it.
 navbar:
   expand            :     # default[md] sm, md, lg, xl, always or never.
   brand:
@@ -105,7 +69,6 @@ navbar:
     - title: Components
       url: /sink/
 
-# B.2. Footer
 footer:
   copyright         :     # default[© year and author] Accepts inline HTML.
   links:
@@ -116,41 +79,21 @@ footer:
   #     icon: bi bi-github
   #     url: https://github.com/username
 
-# C. Appearance
-# Skins, the Auto Themer and the tokens in vars:
-# https://dieghernan.github.io/chulapa2/docs/theming
-# Browse the skins: https://dieghernan.github.io/chulapa2/skins
-# C.1. Google Fonts
-google_fonts: []
-#  - url: https://fonts.googleapis.com/css2?family=Raleway&family=Rubik&display=swap
+# Search. The search page is _pages/search.md.
+search:
+  provider          :     minisearch # minisearch, fusejs or algolia. Blank turns search off.
+  label             :     # default[Search]
+  landing_page      :     /search/ # default[/search]
+  maxwords          :     # default[30] Words of each page in the local index.
+  show_attrib       :     # default[true]
+  algolia_logo      :     # default[true] Check your plan before hiding it.
 
-# C.2. Main appearance
-chulapa-skin:
-  skin              :     media # A bundled skin, or auto for a palette from vars.primary-base.
-  autothemer        :     # true generates a palette from vars.primary-base.
-  highlight         :     # default[theme] Syntax highlighting palette.
-  use-dual-mode     :     true # Adds a dark appearance generated from the skin. A chulapa-skin-dark section takes precedence.
-  vars:
-    primary-base    :     # e.g. "#285d70"
-    # body-font-family: "Rubik, sans-serif"
-    # heading-font-family: "Raleway, sans-serif"
-
-# C.3. Alternate appearance, usually dark, instead of the generated one.
-# It also adds the color mode selector.
-# chulapa-skin-dark:
-#   skin: slate
-#   autothemer:
-#   highlight:
-#   vars:
-#     primary-base:
-
-# D. Content
-# D.1. Pagination of the posts on the home page, index.html.
+# Posts on the home page, index.html.
 paginate: 5
 paginate_path: /page:num/
 paginator_maxnum: 3
 
-# D.2. Reading series. Pages join with series: [{id: starter-tour, order: 1}]
+# Reading series. Pages join with series: [{id: starter-tour, order: 1}]
 # and show it with {% include snippets/series-chapters.html %}.
 series:
   starter-tour:
@@ -158,8 +101,72 @@ series:
     # part_label: Part        # default[Part]
     # index_label: All parts  # default[Series index]
 
-# D.3. Posts and pages
-# Page options: https://dieghernan.github.io/chulapa2/docs/front-matter
+# Fonts from https://fonts.google.com/. Use them with the font tokens in vars.
+google_fonts: []
+#  - url: https://fonts.googleapis.com/css2?family=Raleway&family=Rubik&display=swap
+
+# A dark mode of your choice, instead of the one from use-dual-mode.
+# chulapa-skin-dark:
+#   skin: slate
+#   autothemer:
+#   highlight:
+#   vars:
+#     primary-base:
+
+# =============================================================================
+# 3. Advanced settings
+# =============================================================================
+
+# Theme. Append @TAG or @COMMIT to stay on one version of chulapa2.
+remote_theme: dieghernan/chulapa2
+
+# Address. Leave both blank on GitHub Pages: the publishing workflow sets them.
+url                 :     # Set it for a custom domain, e.g. https://example.com
+baseurl             :
+words_per_minute    :     # default[200] Reading time in the tag and category clouds.
+timezone            :     # e.g. Europe/Madrid
+
+# Sharing and structured data.
+x_handle            :     # X account for the X Card.
+social_image        :     # Default sharing image. Default: your GitHub avatar.
+# social_image_alt: A street in Madrid
+# social_image_width: 1200
+# social_image_height: 630
+# social_image_type: image/jpeg
+social_locale       :     # language_TERRITORY, e.g. en_US
+social_locale_alternates: [] # e.g. [es_ES, fr_FR]
+# Optional JSON-LD publisher. Without it, the publisher is the site author
+# or the GitHub owner, with the home page as its URL.
+# publisher:
+#   type: Organization    # Or Person.
+#   name:
+#   url:
+#   logo:                 # Organization only.
+#   image:                # Person only.
+
+# Icons. Bootstrap Icons work without configuration. Font Awesome Free is opt-in.
+fa_version          :     # 6 or 7 to load Font Awesome Free.
+fa_kit_code         :     # A hosted Font Awesome Kit. Takes precedence over fa_version.
+
+# Analytics.
+gtag_id             :     # Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX
+goatcounter         :     # Counting endpoint, e.g. https://example.goatcounter.com/count
+
+# Comments. Posts show them once a provider is set (see show_comments below).
+# For giscus, put the script from https://giscus.app/ in
+# _includes/custom/giscus.html.
+comments:
+  provider          :     # giscus or disqus.
+  disqus_shortname  :
+  # giscus_include: custom/giscus.html
+
+# Algolia search reads an index that you build and publish yourself.
+# algolia:
+#   application_id:
+#   index_name:
+#   search_only_api_key:
+
+# Posts and pages. Page options: https://dieghernan.github.io/chulapa2/docs/front-matter
 permalink: /blog/:year/:month/:day/:title/
 defaults:
   - scope:
@@ -189,7 +196,7 @@ defaults:
   #   values:
   #     image_col: gallery
 
-# E. Jekyll
+# Jekyll.
 plugins:
   - jekyll-remote-theme
   - jekyll-paginate
