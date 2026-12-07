@@ -16,6 +16,9 @@ concurrency:
 
 jobs:
   build:
+    # Skip the push that creates the repository from the template: GitHub
+    # Pages is still off then. The next commit publishes the site.
+    if: ${{ !github.event.created }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
