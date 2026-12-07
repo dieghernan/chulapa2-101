@@ -19,6 +19,9 @@ You can do everything on GitHub. You need no software on your computer.
 3. Open `_config.yml`, select the pencil icon and change `title`,
    `description` and `author.name`. Commit the changes to `main`.
 
+The workflow also ran when you created the repository and failed, because
+Pages was still off. Your commit in step 3 starts it again.
+
 The **Actions** tab shows the build. When it finishes, **Settings > Pages**
 shows your site's address, such as `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`.
 Every commit to `main` publishes the site again.
