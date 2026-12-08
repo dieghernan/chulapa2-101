@@ -1,7 +1,7 @@
 # <span class="chulapa">chulapa2</span> 101
 
 A ready-to-use personal blog built with [<span class="chulapa">chulapa2</span>](https://github.com/dieghernan/chulapa2),
-a Jekyll theme on Bootstrap 6. It comes with three sample posts, an About
+a Jekyll theme on Bootstrap 6. It comes with nine sample posts, an About
 page, archives, search, feeds and a page of component examples, ready for
 you to make your own.
 
@@ -100,7 +100,7 @@ every option.
 
 | File | What to do |
 | --- | --- |
-| `_posts/` | Delete the three sample posts when you have your own. |
+| `_posts/` | Delete the nine sample posts when you have your own. |
 | `_pages/about.md` | Write about yourself and change the `hello@example.com` address. |
 | `index.html` | Change the heading and the introduction. |
 | `_pages/sink.md` | Keep it as a source of examples, or delete it and its **Components** entry under `navbar.nav` in `_config.yml`. |
