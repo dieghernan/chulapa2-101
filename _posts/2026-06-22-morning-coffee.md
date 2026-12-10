@@ -3,7 +3,7 @@ title: Morning coffee and quiet streets
 categories: [Journal]
 tags: [journal, mornings]
 header_image: https://picsum.photos/id/1060/1200/400
-header_image_alt: A white coffee cup on a wooden table beside an open notebook
+header_image_alt: A kettle pours water into a paper filter over a glass coffee carafe
 ---
 
 Some mornings the city still feels half-asleep. I left early, bought a coffee and walked a few blocks with no particular destination.

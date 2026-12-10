@@ -4,7 +4,7 @@ categories: [Walks]
 tags: [journal, books, walks]
 description: A slow visit to a second-hand bookstore, with a few unexpected finds.
 social_image: https://picsum.photos/id/24/1200/800
-social_image_alt: Stacks of books on wooden shelves in soft afternoon light
+social_image_alt: An open book with yellowed pages on a wooden table
 ---
 
 I ducked into a second-hand bookstore to escape the heat and ended up staying longer than planned.
@@ -13,7 +13,7 @@ I ducked into a second-hand bookstore to escape the heat and ended up staying lo
 
 Between travel guides from the 1980s and a shelf of poetry, I picked up a thin book of essays I had never heard of. The previous owner had left a few pencil marks in the margins.
 
-![Stacks of books on wooden shelves in soft afternoon light](https://picsum.photos/id/24/1200/800)
+![An open book with yellowed pages on a wooden table](https://picsum.photos/id/24/1200/800)
 
 Someone else had already walked these pages.
 {: .caption}

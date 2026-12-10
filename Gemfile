@@ -1,6 +1,8 @@
 source "https://rubygems.org"
 
 gem "jekyll", "~> 4.4"
+# Liquid 4 needs an explicit bigdecimal dependency with Ruby 3.4.
+gem "bigdecimal", "~> 4.1"
 
 group :jekyll_plugins do
   # Loads chulapa2 from GitHub, as set by remote_theme in _config.yml.

@@ -3,7 +3,7 @@ title: A short list for the end of summer
 categories: [Projects]
 tags: [journal, projects, lists]
 header_image: https://picsum.photos/id/1015/1200/400
-header_image_alt: A quiet coastal path with low vegetation under a clear sky
+header_image_alt: A blue fjord between steep, rocky mountains
 ---
 
 August is almost over. Before the pace of autumn returns, I made a short list of things I still want to do while the evenings stay warm.

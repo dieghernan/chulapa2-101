@@ -51,8 +51,9 @@ Select **Commit changes** and confirm. Then open the **Actions** tab: the
 `https://ana.github.io/my-site/`. Your title is in the navbar and your name
 in the footer. Every commit to `main` publishes the site again.
 
-The large heading of the home page comes from `title` and `subtitle` at the
-top of `index.html`. Edit them the same way.
+The home page heading and subtitle come from `title` and `description` in
+`_config.yml`. To give the home page its own heading and subtitle, add
+`title` and `subtitle` between the `---` lines at the top of `index.html`.
 
 ## 4. Write your first post
 
@@ -102,7 +103,7 @@ every option.
 | --- | --- |
 | `_posts/` | Delete the nine sample posts when you have your own. |
 | `_pages/about.md` | Write about yourself and change the `hello@example.com` address. |
-| `index.html` | Change the heading and the introduction. |
+| `index.html` | Change the introduction. Add `title` and `subtitle` at the top if you want to override the defaults from `_config.yml`. |
 | `_pages/sink.md` | Keep it as a source of examples, or delete it and its **Components** entry under `navbar.nav` in `_config.yml`. |
 
 Keep the other files in `_pages/`: they make the archive, category, tag,
@@ -111,7 +112,7 @@ search and 404 pages.
 ### Before you share your site
 
 - [ ] `title`, `description` and `author.name` in `_config.yml` are yours.
-- [ ] The heading and introduction in `index.html` are yours.
+- [ ] The home page heading and subtitle are yours, and you have replaced the introduction in `index.html`.
 - [ ] The About page has your text and contact address.
 - [ ] The sample posts are gone or replaced.
 - [ ] The menu in `_config.yml` lists only pages you keep.
@@ -149,6 +150,9 @@ Open **Actions**, select the failed run and read the failed step:
 - **Run `bundle exec jekyll build`** reports a YAML error when the
   indentation in `_config.yml` or in a post's front matter is off. Compare
   it with the examples above, commit the fix and wait for the new run.
+- **`cannot load such file -- bigdecimal`** can affect older copies of the
+  template. Add `gem "bigdecimal", "~> 4.1"` to `Gemfile` after the `jekyll`
+  line, then commit the fix. See [issue #207](https://github.com/dieghernan/chulapa2/issues/207).
 
 To publish without a new commit, open **Actions > Deploy site to Pages** and
 select **Run workflow**.

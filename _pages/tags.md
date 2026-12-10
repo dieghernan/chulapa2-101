@@ -8,5 +8,5 @@ include_collection: posts
 include_on_search: false
 ---
 
-Choose a topic to find related stories. Journal brings together all the
-posts; walks and projects follow the things I enjoy doing.
+Choose a topic to find related stories. Browse tags such as journal, walks
+and projects to find posts about the things I enjoy doing.
