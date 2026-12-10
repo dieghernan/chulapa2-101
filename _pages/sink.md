@@ -36,11 +36,27 @@ Every heading gets a permalink on hover or focus.
 
 ## Images
 
+Put the caption in a paragraph after the image. Add `{: .caption}` on the
+next line.
+
+{% capture example %}
+
 ![A narrow alley between red brick buildings, with plants and fire escapes on the walls](https://picsum.photos/id/1047/1200/800)
 
-A Markdown image followed by a line with `{: .caption}` becomes a figure
-with a caption.
+A brick alley with fire escapes.
 {: .caption}
+
+{% endcapture %}
+
+{{ example | markdownify }}
+
+<details markdown="1" class="mt-3 mb-6">
+  <summary class="fs-xs">View source</summary>
+
+```markdown
+{{ example | strip }}
+```
+</details>
 
 <figure class="figure">
   <img class="figure-img img-fluid rounded" src="https://picsum.photos/id/1047/1200/800" width="1200" height="800" alt="A narrow alley between red brick buildings, with plants and fire escapes on the walls">
