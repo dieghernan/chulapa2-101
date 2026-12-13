@@ -150,6 +150,12 @@ mermaid: true
 puts "The market opens at 08:00"
 ```
 
+A button with `data-chulapa-copy` copies other text, such as a command.
+
+<button class="btn-outline btn-sm" type="button" data-chulapa-copy="bundle exec jekyll serve" hidden>
+  Copy <code>bundle exec jekyll serve</code> <i class="bi bi-copy" aria-hidden="true"></i>
+</button>
+
 ## Horizontal rule
 
 The paragraph above the rule.
