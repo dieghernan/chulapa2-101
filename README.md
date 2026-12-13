@@ -151,7 +151,7 @@ Open **Actions**, select the failed run and read the failed step:
   indentation in `_config.yml` or in a post's front matter is off. Compare
   it with the examples above, commit the fix and wait for the new run.
 - **`cannot load such file -- bigdecimal`** can affect older copies of the
-  template. Add `gem "bigdecimal", "~> 4.1"` to `Gemfile` after the `jekyll`
+  template. Add `gem "bigdecimal"` to `Gemfile` after the `jekyll`
   line, then commit the fix. See [issue #207](https://github.com/dieghernan/chulapa2/issues/207).
 
 To publish without a new commit, open **Actions > Deploy site to Pages** and
