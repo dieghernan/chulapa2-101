@@ -221,6 +221,11 @@ exclude:
   - Gemfile.lock
   - vendor
 
+# Markdown. Other Kramdown options keep Jekyll's defaults.
+kramdown:
+  footnote_backlink: "&uarr;"  # The link back from each footnote.
+
 # Dart Sass compiles the theme stylesheets and assets/css/custom.scss.
 sass:
   style: compressed
+  sourcemap: never        # Without it, Jekyll also publishes a .map file per stylesheet.
