@@ -167,6 +167,7 @@ comments:
   #   floating_button: false
   #   floating_button_position: bottom-right
   #   lang:                # Blank follows the page language.
+  #   theme_styles: true   # false keeps the Disfora dashboard styles.
 
 # Algolia search reads an index that you build and publish yourself.
 # algolia:
