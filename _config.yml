@@ -51,6 +51,7 @@ chulapa-skin:
 # The menu. Each entry has a title and a url, or a child list for a submenu.
 # Write each url without the repository name: the theme adds it.
 navbar:
+  style             :     # default[classic] classic, fab or dual.
   expand            :     # default[md] sm, md, lg, xl, always or never.
   brand:
     title           :     # default[title] Accepts inline HTML.
