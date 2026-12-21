@@ -37,11 +37,12 @@ Every heading gets a permalink on hover or focus.
 ## Images
 
 Put the caption in a paragraph after the image. Add `{: .caption}` on the
-next line.
+next line. Link the image to its file and add `{: data-photoswipe="image"}`
+to open it full screen.
 
 {% capture example %}
 
-![A narrow alley between red brick buildings, with plants and fire escapes on the walls](https://picsum.photos/id/1047/1200/800)
+[![A narrow alley between red brick buildings, with plants and fire escapes on the walls](https://picsum.photos/id/1047/1200/800)](https://picsum.photos/id/1047/1200/800){: data-photoswipe="image"}
 
 A brick alley with fire escapes.
 {: .caption}
