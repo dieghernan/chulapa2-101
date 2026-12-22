@@ -125,6 +125,7 @@ remote_theme: dieghernan/chulapa2
 # Address. Leave both blank on GitHub Pages: the publishing workflow sets them.
 url                 :     # Set it for a custom domain, e.g. https://example.com
 baseurl             :
+date_format         :     # default[%Y-%m-%d] Date format, e.g. "%d %b %Y" for 24 Oct 2026.
 words_per_minute    :     # default[200] Reading time in the tag and category clouds.
 timezone            :     # e.g. Europe/Madrid
 
