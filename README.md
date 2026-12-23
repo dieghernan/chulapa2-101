@@ -137,7 +137,7 @@ search and 404 pages.
   folder and open <http://localhost:4000>.
 - **Stay on one theme version:** `remote_theme: dieghernan/chulapa2` loads
   the latest version at every build. Append `@` and a release tag or commit,
-  such as `dieghernan/chulapa2@904b074`, to pin it.
+  such as `dieghernan/chulapa2@v0.1.0-alpha.1`, to pin it.
 - **Coming from <span class="chulapa">chulapa</span>?** Read the
   [migration guide](https://dieghernan.github.io/chulapa2/docs/migrating-from-chulapa).
 
@@ -145,7 +145,7 @@ search and 404 pages.
 
 Open **Actions**, select the failed run and read the failed step:
 
-- **Setup Pages** fails when Pages does not use GitHub Actions. Repeat
+- **Run `actions/configure-pages`** fails when Pages does not use GitHub Actions. Repeat
   [step 2](#2-turn-on-github-pages), then select **Re-run all jobs**.
 - **Run `bundle exec jekyll build`** reports a YAML error when the
   indentation in `_config.yml` or in a post's front matter is off. Compare
