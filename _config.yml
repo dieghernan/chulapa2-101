@@ -94,7 +94,7 @@ search:
 # Posts on the home page, index.html.
 paginate: 5
 paginate_path: /page:num/
-paginator_maxnum: 3
+# paginator_maxnum: 3      # default[3] Most page numbers shown.
 
 # Reading series. Pages join with series: [{id: starter-tour, order: 1}]
 # and show it with {% include snippets/series-chapters.html %}.
@@ -218,12 +218,10 @@ plugins:
 include:
   - _pages
 
+# Jekyll already leaves out the Gemfile, vendor/bundle and names starting with a dot.
 exclude:
   - README.md
   - LICENSE
-  - Gemfile
-  - Gemfile.lock
-  - vendor
 
 # Markdown. Other Kramdown options keep Jekyll's defaults.
 kramdown:
