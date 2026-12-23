@@ -37,6 +37,7 @@ chulapa-skin:
   autothemer        :     # true generates a palette from vars.primary-base.
   highlight         :     # default[theme] Syntax highlighting palette.
   use-dual-mode     :     true # Adds a dark mode: the skin's own, or one generated from it.
+  initial-mode      :     # system starts first visits in the device's mode; the main appearance by default.
   vars:
     primary-base    :     # e.g. "#285d70"
     # body-font-family: "Rubik, sans-serif"
