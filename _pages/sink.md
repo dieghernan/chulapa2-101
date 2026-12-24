@@ -206,6 +206,14 @@ $$
 \int_0^1 x\,dx = \frac{1}{2}.
 $$
 
+These formulas use MathJax, which `mathjax: true` loads. For a few formulas,
+[MathML](https://dieghernan.github.io/chulapa2/docs/rich-content#mathml-without-a-script)
+is a lighter alternative: browsers draw it without a script or a setting.
+
+```html
+<math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></math>
+```
+
 ## Diagrams
 
 ```mermaid
