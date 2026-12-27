@@ -2,7 +2,7 @@
 title: Morning coffee and quiet streets
 categories: [Journal]
 tags: [journal, mornings]
-header_image: https://picsum.photos/id/1060/1200/400
+header_image: https://picsum.photos/id/1060/1200/400.webp
 header_image_alt: A kettle pours water into a paper filter over a glass coffee carafe
 ---
 

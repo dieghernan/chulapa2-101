@@ -2,7 +2,7 @@
 title: A short list for the end of summer
 categories: [Projects]
 tags: [journal, projects, lists]
-header_image: https://picsum.photos/id/1015/1200/400
+header_image: https://picsum.photos/id/1015/1200/400.webp
 header_image_alt: A blue fjord between steep, rocky mountains
 ---
 

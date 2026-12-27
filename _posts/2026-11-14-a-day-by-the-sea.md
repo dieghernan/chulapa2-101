@@ -3,7 +3,7 @@ title: A day by the sea
 categories: [Travel]
 tags: [travel, nature, walks]
 description: A quiet escape to the coast before winter arrives.
-header_image: https://picsum.photos/id/10/1200/400
+header_image: https://picsum.photos/id/10/1200/400.webp
 header_image_alt: A natural landscape with trees and water
 ---
 
