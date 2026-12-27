@@ -2,7 +2,7 @@
 title: A first story
 categories: [Journal]
 tags: [journal, beginnings]
-header_image: https://picsum.photos/id/1051/1200/400
+header_image: https://picsum.photos/id/1051/1200/400.webp
 header_image_alt: A weathered wooden pier pointing across a calm lake toward misty mountains
 ---
 

@@ -8,9 +8,9 @@ mathjax: true
 mermaid: true
 include_on_search: false
 gallery_alts:
-  https://picsum.photos/id/1043/1200/800: Pine trees and a granite cliff above a calm river
-  https://picsum.photos/id/1050/1200/800: Pale sea cliffs and rock stacks rising from turquoise water
-  https://picsum.photos/id/1057/1200/800: Green wooded mountains dropping to the sea at sunset
+  https://picsum.photos/id/1043/1200/800.webp: Pine trees and a granite cliff above a calm river
+  https://picsum.photos/id/1050/1200/800.webp: Pale sea cliffs and rock stacks rising from turquoise water
+  https://picsum.photos/id/1057/1200/800.webp: Green wooded mountains dropping to the sea at sunset
 series:
   - id: starter-tour
     order: 2
@@ -42,7 +42,7 @@ to open it full screen.
 
 {% capture example %}
 
-[![A narrow alley between red brick buildings, with plants and fire escapes on the walls](https://picsum.photos/id/1047/1200/800)](https://picsum.photos/id/1047/1200/800){: data-photoswipe="image"}
+[![A narrow alley between red brick buildings, with plants and fire escapes on the walls](https://picsum.photos/id/1047/1200/800.webp)](https://picsum.photos/id/1047/1200/800.webp){: data-photoswipe="image"}
 
 A brick alley with fire escapes.
 {: .caption}
@@ -60,7 +60,7 @@ A brick alley with fire escapes.
 </details>
 
 <figure class="figure">
-  <img class="figure-img img-fluid rounded" src="https://picsum.photos/id/1047/1200/800" width="1200" height="800" alt="A narrow alley between red brick buildings, with plants and fire escapes on the walls">
+  <img class="figure-img img-fluid rounded" src="https://picsum.photos/id/1047/1200/800.webp" width="1200" height="800" alt="A narrow alley between red brick buildings, with plants and fire escapes on the walls">
   <figcaption class="figure-caption">Bootstrap's figure, written in HTML.</figcaption>
 </figure>
 
@@ -182,7 +182,7 @@ The paragraph below the rule.
 ## Card
 
 <div class="card mb-5">
-  <img class="card-img-top" src="https://picsum.photos/id/1065/800/200" alt="">
+  <img class="card-img-top" src="https://picsum.photos/id/1065/800/200.webp" alt="">
   <div class="card-body">
     <h3>A card heading</h3>
     <p class="mb-0">Cards keep their own spacing.</p>
@@ -243,9 +243,9 @@ flowchart LR
 
 Select an image to open it full screen in PhotoSwipe.
 
-{% include snippets/masonry.html external="https://picsum.photos/id/1043/1200/800, https://picsum.photos/id/1050/1200/800, https://picsum.photos/id/1057/1200/800" image_alts=page.gallery_alts photoswipe=true %}
+{% include snippets/masonry.html external="https://picsum.photos/id/1043/1200/800.webp, https://picsum.photos/id/1050/1200/800.webp, https://picsum.photos/id/1057/1200/800.webp" image_alts=page.gallery_alts photoswipe=true %}
 
-{% include snippets/carousel.html external="https://picsum.photos/id/1043/1200/800, https://picsum.photos/id/1050/1200/800, https://picsum.photos/id/1057/1200/800" image_alts=page.gallery_alts label="Landscapes" interval=4000 controls=true indicators=true photoswipe=true %}
+{% include snippets/carousel.html external="https://picsum.photos/id/1043/1200/800.webp, https://picsum.photos/id/1050/1200/800.webp, https://picsum.photos/id/1057/1200/800.webp" image_alts=page.gallery_alts label="Landscapes" interval=4000 controls=true indicators=true photoswipe=true %}
 
 ## Map
 

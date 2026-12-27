@@ -3,7 +3,7 @@ title: An evening walk through the city
 categories: [Walks]
 tags: [journal, walks]
 description: A slow evening walk past lit office towers, with a photograph of the city after dark.
-social_image: https://picsum.photos/id/1078/1200/800
+social_image: https://picsum.photos/id/1078/1200/800.webp
 social_image_alt: An office tower at night, its windows lit floor by floor
 ---
 
@@ -17,7 +17,7 @@ Near the station, I stopped to look up at an office tower instead of the
 crossing signal. Floor after floor of windows glowed against the sky, and for
 a moment the city seemed to have a completely different rhythm.
 
-![An office tower at night, its windows lit floor by floor](https://picsum.photos/id/1078/1200/800)
+![An office tower at night, its windows lit floor by floor](https://picsum.photos/id/1078/1200/800.webp)
 
 The lights stay on long after the offices empty.
 {: .caption}

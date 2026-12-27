@@ -2,7 +2,7 @@
 title: A small project for the weekend
 categories: [Projects]
 tags: [journal, projects]
-header_image: https://picsum.photos/id/1073/1200/400
+header_image: https://picsum.photos/id/1073/1200/400.webp
 header_image_alt: Dozens of open book pages pinned edge to edge on a wall
 ---
 
