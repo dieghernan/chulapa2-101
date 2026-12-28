@@ -4,6 +4,7 @@ subtitle: Every Markdown element and editorial component, ready to copy
 header_type: base
 permalink: /sink/
 show_sidetoc: true
+show_author: true
 mathjax: true
 mermaid: true
 include_on_search: false
@@ -181,13 +182,26 @@ The paragraph below the rule.
 
 ## Card
 
-<div class="card mb-5">
-  <img class="card-img-top" src="https://picsum.photos/id/1065/800/200.webp" alt="">
+<div class="card card-subtle theme-accent my-5">
+  <div class="card-header">Featured</div>
+  <img class="card-img" src="https://picsum.photos/id/1065/800/200.webp" alt="">
   <div class="card-body">
-    <h3>A card heading</h3>
-    <p class="mb-0">Cards keep their own spacing.</p>
+    <h3 class="card-title">A card heading</h3>
+    <p class="card-text">Cards keep their own spacing.</p>
   </div>
+  <div class="card-footer fg-2">2 days ago</div>
 </div>
+
+## Icons
+
+Use any [Bootstrap Icons](https://icons.getbootstrap.com/) class. An icon that
+stands alone, such as in a link, needs a text label.
+
+<p class="d-flex flex-wrap gap-5">
+  <span><i class="bi bi-geo-alt" aria-hidden="true"></i> Madrid</span>
+  <span><i class="bi bi-calendar-event" aria-hidden="true"></i> Saturday</span>
+  <a href="https://icons.getbootstrap.com/" aria-label="Bootstrap Icons"><i class="bi bi-bootstrap" aria-hidden="true"></i></a>
+</p>
 
 ## Footnotes
 
@@ -223,6 +237,27 @@ flowchart LR
   A[Check the hours] -->|Market is open| B[Browse the stalls]
   B --> C[Find a table]
 ```
+
+## Table of contents
+
+`{:toc}` replaces the list item above it with the contents of the page.
+
+* Placeholder
+{:toc}
+
+## Author card
+
+`show_author: true` in the front matter shows the author card: beside the
+article on wide screens and above it on narrow ones. It takes your name,
+avatar, location and links from `author` in `_config.yml`.
+
+The posts also show their date, share links, categories, tags, related posts
+and links to the previous and next post. The `defaults` in `_config.yml` turn
+them on.
+
+## Document list
+
+{% include components/simplelist.html cacheddocs=site.posts cachedlimit=4 heading_level=3 %}
 
 ## Series navigation
 

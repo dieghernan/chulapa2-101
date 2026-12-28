@@ -3,6 +3,7 @@ title: About
 subtitle: A little background
 header_type: base
 permalink: /about/
+show_author: true
 description: A personal journal about city walks, everyday discoveries and small creative projects.
 series:
   - id: starter-tour
