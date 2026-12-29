@@ -94,7 +94,7 @@ search:
 # Posts on the home page, index.html.
 paginate: 5
 paginate_path: /page:num/
-# paginator_maxnum: 3      # default[3] Most page numbers shown.
+# paginator_maxnum: 3      # default[3] Most page numbers shown; phones show up to 3.
 
 # Reading series. Pages join with series: [{id: starter-tour, order: 1}]
 # and show it with {% include snippets/series-chapters.html %}.
