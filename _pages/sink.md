@@ -43,7 +43,7 @@ to open it full screen.
 
 {% capture example %}
 
-[![A narrow alley between red brick buildings, with plants and fire escapes on the walls](https://picsum.photos/id/1047/1200/800.webp)](https://picsum.photos/id/1047/1200/800.webp){: data-photoswipe="image"}
+[![A narrow alley between red brick buildings, with plants and fire escapes on the walls](https://picsum.photos/id/1047/1200/800.webp){: width="1200" height="800"}](https://picsum.photos/id/1047/1200/800.webp){: data-photoswipe="image"}
 
 A brick alley with fire escapes.
 {: .caption}
