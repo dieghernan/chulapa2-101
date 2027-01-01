@@ -61,7 +61,7 @@ A brick alley with fire escapes.
 </details>
 
 <figure class="figure">
-  <img class="figure-img img-fluid rounded" src="https://picsum.photos/id/1047/1200/800.webp" width="1200" height="800" alt="A narrow alley between red brick buildings, with plants and fire escapes on the walls">
+  <img class="img-fluid rounded" src="https://picsum.photos/id/1047/1200/800.webp" width="1200" height="800" alt="A narrow alley between red brick buildings, with plants and fire escapes on the walls">
   <figcaption class="figure-caption">Bootstrap's figure, written in HTML.</figcaption>
 </figure>
 
