@@ -91,10 +91,10 @@ search:
   show_attrib       :     # default[true]
   algolia_logo      :     # default[true] Check your plan before hiding it.
 
-# Posts on the home page, index.html.
+# jekyll-paginate uses the home page. Keep index.html without a permalink.
 paginate: 5
 paginate_path: /page:num/
-# paginator_maxnum: 3      # default[3] Most page numbers shown; phones show up to 3.
+# paginator_maxnum: 3      # Maximum page numbers (minimum 2). Below md (768 px), at most 3.
 
 # Reading series. Pages join with series: [{id: starter-tour, order: 1}]
 # and show it with {% include snippets/series-chapters.html %}.
